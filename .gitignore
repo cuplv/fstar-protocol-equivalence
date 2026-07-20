@@ -1,0 +1,11 @@
+.DS_Store
+*~
+*.hints
+.depend
+_cache
+_output
+output
+_opam
+.cache
+.vscode
+*.checked
